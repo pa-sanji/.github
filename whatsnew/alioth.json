@@ -4,83 +4,93 @@
   "highlights": [
     {
       "icon": "✦",
-      "title": "Qualcomm QSSI LA.QSSI.17.0.r1-12400",
-      "summary": "Merged the latest Qualcomm QSSI baseline with audio policy, media and Codec2 fixes."
+      "title": "Qualcomm QSSI LA.QSSI.17.0.r1-13000",
+      "summary": "Merged the latest Qualcomm QSSI baseline with audio, media and Codec2 fixes."
     },
     {
       "icon": "✦",
-      "title": "Screen mirroring and casting",
-      "summary": "WFD now works, and the phone stays responsive while casting."
+      "title": "Penguin Laboratory",
+      "summary": "A new app for status bar, notification, lock screen, gesture, sound and display options."
     },
     {
       "icon": "✦",
-      "title": "Google Camera photo mode",
-      "summary": "RAW10 buffers allocate correctly again, so the viewfinder and shutter work."
+      "title": "Edge lighting and Wonderland",
+      "summary": "Photo cutouts rain across the screen on notifications, and layered wallpapers drift as you tilt."
     },
     {
       "icon": "✦",
-      "title": "Grid previews and applying",
-      "summary": "Wallpaper & style previews are correct, and 5x5/5x6 now applies immediately."
+      "title": "Lunaris Quick Settings",
+      "summary": "A new Quick Settings style with sideways panel switching and media seek bars."
     },
     {
       "icon": "✦",
-      "title": "Dock matches the grid",
-      "summary": "The bottom dock now uses the grid's hotseat count instead of staying at 4 columns."
+      "title": "Lock screen and battery",
+      "summary": "New lock screen media player styles and Lunaris battery usage graphs."
     },
     {
       "icon": "✦",
-      "title": "NFC on the Mi 11X",
-      "summary": "The non-NFC model no longer starts NFC on unsupported hardware and ANR-loops."
+      "title": "UDFPS animation and icons",
+      "summary": "The fingerprint sensor shows animations and icon packs, including on the screen-off display."
     },
     {
       "icon": "✦",
-      "title": "Audio stack",
-      "summary": "Stock audio HAL and volume listener restored, fixing the gain-calibration loop."
+      "title": "Screen-off tap",
+      "summary": "Choose what a tap on the dark screen does, with a schedule for the fingerprint icon."
     },
     {
       "icon": "✦",
-      "title": "24-bit audio and A2DP",
-      "summary": "24-bit audio and Bluetooth A2DP offload are restored."
+      "title": "Liquid Glass",
+      "summary": "Notifications, lock screen cards and the media carousel are frosted and readable in both themes."
     },
     {
       "icon": "✦",
-      "title": "Thermal stack",
-      "summary": "Stock QTI thermal map restored for correct thermal and charging behaviour."
+      "title": "ColorOS shade",
+      "summary": "A dual-tone option, with a readable header, carrier text and edit button."
     },
     {
       "icon": "✦",
-      "title": "Stock HIDL 2.2 perf blobs",
-      "summary": "Restored the alioth perf service, HIDL 2.2 libraries, game optimization feature and 0x104A game hints."
+      "title": "Voice isolation",
+      "summary": "Voice isolation for calls, with a Quick Settings tile."
     },
     {
       "icon": "✦",
-      "title": "Dolby in games",
-      "summary": "Dolby effects stay active in games that play audio through the media stream."
+      "title": "Obscura",
+      "summary": "Hide and block apps with per-user policies, and launch hidden apps from the manager."
     },
     {
       "icon": "✦",
-      "title": "Vanilla GApps space",
-      "summary": "Vanilla builds reserve space so a GApps package can be flashed later."
+      "title": "Flight recorder",
+      "summary": "Keeps the last kernel logs and offers a bug report after an unexpected restart."
     },
     {
       "icon": "✦",
-      "title": "Quick Settings and lock screen",
-      "summary": "COS cascade, in-place notifications, Tall Stack clock, battery info and a data-disabled toggle."
+      "title": "Rendering and compilation",
+      "summary": "Per-app hybrid rendering and on-demand app compilation from Penguin Laboratory."
     },
     {
       "icon": "✦",
-      "title": "Double-tap to wake",
-      "summary": "Responds immediately without starting the proximity sensor first."
+      "title": "Status bar icons",
+      "summary": "Wi-Fi 7 and 5G++ icons, themed notification icons and a centered notification icon option."
     },
     {
       "icon": "✦",
-      "title": "Dialer and Recents",
-      "summary": "Dialer glass bars are tinted grey, and Recents memory info stays above the navigation bar."
+      "title": "Performance",
+      "summary": "Shade blur, notification stack, wallpaper zoom and window animations do less redundant work."
     },
     {
       "icon": "✦",
-      "title": "Audio sharing",
-      "summary": "Classic audio-sharing codec and per-device volume controls added."
+      "title": "Updater",
+      "summary": "Incremental OTAs now install when they match the running build."
+    },
+    {
+      "icon": "✦",
+      "title": "Security and charging",
+      "summary": "November 2026 security patch, Chromium WebView 158, hookless KernelSU and PPS charging restored."
+    },
+    {
+      "icon": "✦",
+      "title": "Audio and video",
+      "summary": "Dolby keeps working after toggling, and Telegram video playback is fixed."
     }
   ]
 }

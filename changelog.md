@@ -1,23 +1,25 @@
 PenguinOS Celerity Unofficial
-Build Date : 12/11/2026
-- Merged the Qualcomm QSSI LA.QSSI.17.0.r1-12400-qssi.0 baseline.
-- Screen mirroring and casting now work, and the phone stays responsive while casting.
-- Google Camera photo mode is fixed; the viewfinder and shutter work again.
-- Wallpaper & style grid previews now show the correct layout for every option.
-- Changing the home-screen grid (including 5x5) now applies immediately.
-- Fixed NFC on the Mi 11X non-NFC model, where it started on unsupported hardware and looped in the background.
-- Restored the stock audio HAL and volume listener, fixing audio calibration and volume handling.
-- Restored 24-bit audio and Bluetooth A2DP offload.
-- Restored the stock thermal stack for correct thermal and charging behaviour.
-- Restored the stock HIDL 2.2 perf blobs, perf service and game optimization feature for app and game boosts.
-- Dolby effects now stay active in games that play audio through the media stream.
-- Vanilla builds now reserve space so a GApps package can be flashed later.
-- ColorOS-style Quick Settings now unfolds as a cascade and follows your finger.
-- Lock-screen notifications now expand in place.
-- Added the Tall Stack lock-screen clock style.
-- Lock-screen charging info now shows the actual current, voltage and wattage.
-- Added a toggle to hide the data-disabled indicator.
-- Double-tap to wake now responds immediately without waking the proximity sensor first.
-- Dialer glass bars are tinted grey.
-- Recents memory info now stays above the navigation bar.
-- Added classic audio-sharing codec and per-device volume controls.
+Build Date : 06/12/2026
+- Merged the Qualcomm QSSI LA.QSSI.17.0.r1-13000-qssi.0 baseline.
+- Updated Chromium WebView to 158.
+- Added Penguin Laboratory, a new app for status bar, notification, lock screen, gesture, sound and display options.
+- Penguin Laboratory also brings edge lighting, Wonderland wallpapers, UDFPS icon packs, hybrid rendering and on-demand app compilation.
+- Added the Lunaris Quick Settings style with sideways panel switching.
+- Added Lunaris media seek bars in the shade, new lock screen media player styles and battery usage graphs in Settings.
+- The in-display fingerprint now shows the UDFPS animation and icon packs, and the fingerprint icon can stay on the screen-off display.
+- Added a screen-off tap action you can choose, with a schedule for the fingerprint icon.
+- Liquid Glass notifications and lock screen cards are frosted and readable in both light and dark themes.
+- The ColorOS shade now has a dual-tone option, and its header, carrier text and edit button stay readable.
+- Added voice isolation for calls, with a Quick Settings tile.
+- Added Obscura app hiding and blocking with per-user policies.
+- Added a flight recorder that keeps the last kernel logs and offers a bug report after an unexpected restart.
+- Added Wi-Fi 7 and 5G++ status bar icons and hid the 6Rx data icons.
+- Themed app icons now apply to notifications and the status bar, with new notification icon alignment options.
+- Added custom carrier text and a lock screen carrier name toggle.
+- The UI is smoother: shade blur, notification stack, wallpaper zoom and window animations do less redundant work.
+- Fixed blur trails when heads-up notifications are dismissed, a UI freeze on Bluetooth changes, large-image wallpaper cropping, and Contacts drawing under the action bar.
+- Auto-brightness now keeps its curve around a manual brightness adjustment.
+- Updater now installs incremental OTAs that match the running build.
+- Updated the security patch level to November 2026 and switched the kernel to hookless KernelSU.
+- PPS charging and the stock charging daemon are enabled again.
+- Dolby audio now keeps working after toggling the effect, and Telegram video playback is fixed after reconnecting the output surface.

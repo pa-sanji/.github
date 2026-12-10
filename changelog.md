@@ -9,8 +9,11 @@ Build Date : 10/12/2026
 - Added Lockscreen charging info toggle and OmniJaws weather in Smartspace (for Vanilla/microG builds).
 - Added Alternate QS tile and notification background color toggles (under Display) and fixed heads-up notification blur / off-main-thread detach crashes.
 - Added Per-app hybrid rendering (with SystemUI, Launcher, and per-app picker), Floating rotation button toggle, Copy screenshots to clipboard only (with save-to-storage action), and Show clipboard overlay toggle.
-- Added Force `LTE_CA` per-subscription override, restored Bangladesh (470) and Unifi (502/153) APNs for mobile data, fixed SIM network selection crash, and quieted N1 mode query log spam.
+- Added Force `LTE_CA` per-subscription override, enabled VoNR by default across carriers, restored Bangladesh (470) and Unifi (502/153) APNs for mobile data, fixed SIM network selection crash, and quieted N1 mode query log spam.
+- Fixed YouTube HDR border flashing and unlocked native Enhanced HDR brightness settings via `alioth` display configuration and HDR/WCG composition properties.
+- Upgraded the status bar real-time network speed indicator to AxionAOSP's compact stacked layout.
+- Silenced Laminar PowerHAL `uclamp.min` `EPERM` and SDM hardware scaler log spam.
 - Improved Wi-Fi roaming and network switching by aligning `alioth` Wi-Fi overlays, country code, and roaming config.
 - Fixed NFC support on `alioth` CLO trees.
 - Included Aperture camera on Vanilla/microG builds for QR code scanning while keeping MiuiCamera on GApps builds.
-- Fixed Launcher3 hotseat pill collapse and blur disappearance when QSB is disabled, merged upstream Launcher3 updates, fixed recents action button alignment/styling, and added an **Use AOSPA themed icons** toggle in Launcher settings.
+- Fixed Launcher3 hotseat pill collapse and blur disappearance when QSB is disabled or after opening apps from folders, merged upstream Launcher3 updates, fixed recents action button alignment/styling, and added an **Use AOSPA themed icons** toggle in Launcher settings.

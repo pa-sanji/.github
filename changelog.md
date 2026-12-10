@@ -1,25 +1,16 @@
-PenguinOS Celerity Unofficial
-Build Date : 06/12/2026
-- Merged the Qualcomm QSSI LA.QSSI.17.0.r1-13000-qssi.0 baseline.
-- Updated Chromium WebView to 158.
-- Added Penguin Laboratory, a new app for status bar, notification, lock screen, gesture, sound and display options.
-- Penguin Laboratory also brings edge lighting, Wonderland wallpapers, UDFPS icon packs, hybrid rendering and on-demand app compilation.
-- Added the Lunaris Quick Settings style with sideways panel switching.
-- Added Lunaris media seek bars in the shade, new lock screen media player styles and battery usage graphs in Settings.
-- The in-display fingerprint now shows the UDFPS animation and icon packs, and the fingerprint icon can stay on the screen-off display.
-- Added a screen-off tap action you can choose, with a schedule for the fingerprint icon.
-- Liquid Glass notifications and lock screen cards are frosted and readable in both light and dark themes.
-- The ColorOS shade now has a dual-tone option, and its header, carrier text and edit button stay readable.
-- Added voice isolation for calls, with a Quick Settings tile.
-- Added Obscura app hiding and blocking with per-user policies.
-- Added a flight recorder that keeps the last kernel logs and offers a bug report after an unexpected restart.
-- Added Wi-Fi 7 and 5G++ status bar icons and hid the 6Rx data icons.
-- Themed app icons now apply to notifications and the status bar, with new notification icon alignment options.
-- Added custom carrier text and a lock screen carrier name toggle.
-- The UI is smoother: shade blur, notification stack, wallpaper zoom and window animations do less redundant work.
-- Fixed blur trails when heads-up notifications are dismissed, a UI freeze on Bluetooth changes, large-image wallpaper cropping, and Contacts drawing under the action bar.
-- Auto-brightness now keeps its curve around a manual brightness adjustment.
-- Updater now installs incremental OTAs that match the running build.
-- Updated the security patch level to November 2026 and switched the kernel to hookless KernelSU.
-- PPS charging and the stock charging daemon are enabled again.
-- Dolby audio now keeps working after toggling the effect, and Telegram video playback is fixed after reconnecting the output surface.
+ArcvelleOS Vertex Xtended
+Build Date : 10/12/2026
+- Renamed build variant to Vertex Xtended (`ArcvelleOS-vertex-Xtended-alioth-*-gapps/vanilla.zip`).
+- Updated the kernel to `staging-bpf2` with full history, Android 16+ BPF support, AW8697 haptics, schedutil up/down rate-limit tunables, memcg/PSI, and switched to hookless KernelSU (`re-noroi/KernelSU` `xxksu-driver`).
+- Fixed PD/PPS fast charging while cool and restored `thermal_message` `sconfig` support.
+- Reduced active battery drain and touch discharge spikes: aligned touch/scroll boosts, schedutil, and SurfaceFlinger timers with AOSP; toned down `kona` QTI launch/animation perf boosts; enabled SurfaceFlinger layer caching and HWUI 70% CPU budget; disabled `logcatd` persistence on `user` builds; reduced `Smart5gService` wakeups and `IServicetracker` binder churn.
+- Fixed AOD on charge and enabled `DOZE_SUSPEND` + decoupled auto-suspend so the AP can sleep during AOD, with burn-in protection for status bar and navbar.
+- Added Ambient Display bottom info (battery percentage, battery & CPU temperature, user name) and icon toggle.
+- Added Lockscreen charging info toggle and OmniJaws weather in Smartspace (for Vanilla/microG builds).
+- Added Alternate QS tile and notification background color toggles (under Display) and fixed heads-up notification blur / off-main-thread detach crashes.
+- Added Per-app hybrid rendering (with SystemUI, Launcher, and per-app picker), Floating rotation button toggle, Copy screenshots to clipboard only (with save-to-storage action), and Show clipboard overlay toggle.
+- Added Force `LTE_CA` per-subscription override, restored Bangladesh (470) and Unifi (502/153) APNs for mobile data, fixed SIM network selection crash, and quieted N1 mode query log spam.
+- Improved Wi-Fi roaming and network switching by aligning `alioth` Wi-Fi overlays, country code, and roaming config.
+- Fixed NFC support on `alioth` CLO trees.
+- Included Aperture camera on Vanilla/microG builds for QR code scanning while keeping MiuiCamera on GApps builds.
+- Fixed Launcher3 hotseat pill collapse and blur disappearance when QSB is disabled, merged upstream Launcher3 updates, fixed recents action button alignment/styling, and added an **Use AOSPA themed icons** toggle in Launcher settings.

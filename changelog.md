@@ -15,5 +15,6 @@ Build Date : 10/12/2026
 - Enabled Laminar PowerHAL uclamp.min ADPF boosting via SELinux policy and silenced SDM hardware scaler log spam.
 - Improved Wi-Fi roaming and network switching by aligning `alioth` Wi-Fi overlays, country code, and roaming config.
 - Fixed NFC support on `alioth` CLO trees.
-- Included Aperture camera on Vanilla/microG builds for QR code scanning while keeping MiuiCamera on GApps builds.
+- Included Aperture camera only on Vanilla/microG builds for QR code scanning while keeping MiuiCamera and Google WebView on GApps builds.
+- Updated XiaomiParts with dynamic refresh rate cycling + live QS tile icon, Charging speed limiter profiles, and Qualcomm VPP Picture Engine (SDR-to-HDR and MEMC), while keeping our Material 3 Expressive Compose UI.
 - Fixed Launcher3 hotseat pill collapse and blur disappearance when QSB is disabled or after opening apps from folders, merged upstream Launcher3 updates, fixed recents action button alignment/styling, and added an **Use AOSPA themed icons** toggle in Launcher settings.

@@ -12,7 +12,7 @@ Build Date : 10/12/2026
 - Added Force `LTE_CA` per-subscription override, enabled VoNR by default across carriers, restored Bangladesh (470) and Unifi (502/153) APNs for mobile data, fixed SIM network selection crash, and quieted N1 mode query log spam.
 - Fixed YouTube HDR border flashing and unlocked native Enhanced HDR brightness settings via `alioth` display configuration and HDR/WCG composition properties.
 - Upgraded the status bar real-time network speed indicator to AxionAOSP's compact stacked layout.
-- Silenced Laminar PowerHAL `uclamp.min` `EPERM` and SDM hardware scaler log spam.
+- Enabled Laminar PowerHAL uclamp.min ADPF boosting via SELinux policy and silenced SDM hardware scaler log spam.
 - Improved Wi-Fi roaming and network switching by aligning `alioth` Wi-Fi overlays, country code, and roaming config.
 - Fixed NFC support on `alioth` CLO trees.
 - Included Aperture camera on Vanilla/microG builds for QR code scanning while keeping MiuiCamera on GApps builds.
